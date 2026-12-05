@@ -44,7 +44,7 @@ Two datasets were evaluated independently for each *k*-mer size:
 3. **Clustering & Hyperparameter Tuning:** Evaluated **K-Means**, **Agglomerative Hierarchical Clustering**, and **Gaussian Mixture Models (GMM)**. The upper bound on the number of clusters was capped at *k* ≤ 8 to preserve biological interpretability (accounting for 3 segments and 4 species without artificially fracturing natural groups).
 4. **Evaluation & Biomarker Discovery:** Assessed models using **Silhouette Score** and **Davies-Bouldin Index**, validated clusters against true segment and species labels, and extracted cluster-defining *k*-mer biomarkers using **Z-scores**.
 
-**Code Design:** Core pipeline steps (*k*-mer extraction, PCA, clustering, evaluation, and plotting) are modularized into reusable functions in `notebooks/help_functions.py`, making the workflow easy to extend to additional *k*-mer lengths, clustering algorithms, or viral datasets.
+**Code Design:** Core pipeline steps (*k*-mer extraction, PCA, clustering, evaluation, and plotting) are modularized into reusable functions in `clustering/help_functions.py`, making the workflow easy to extend to additional *k*-mer lengths, clustering algorithms, or viral datasets.
 
 ---
 
